@@ -1,4 +1,3 @@
-Welcome to the Victoria wiki!
 [代表14亿被监控的人说话 中共谎言知多少](https://github.com/ofn1/Victoria/blob/master/readme25.md)
 【新唐人北京时间2020年08月03日讯】7月23日，美国国务卿蓬佩奥在发表对华演讲中强调一个重点：“共产党总是在撒谎，但最大的谎言就是中共代表14亿被其监控、压迫、不敢说话的人说话。”
 
